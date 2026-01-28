@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأسوّق | متجر الأشياء المستعملة في أسيوط - تسوّق ووفر</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- شريط التنقل العلوي -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-recycle"></i>
+                <div>
+                    <h1>الأسوّق</h1>
+                    <p>متجر الأشياء المستعملة في أسيوط</p>
+                </div>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="active"><i class="fas fa-home"></i> الرئيسية</a></li>
+                <li><a href="#products"><i class="fas fa-shopping-bag"></i> المنتجات</a></li>
+                <li><a href="#categories"><i class="fas fa-th-large"></i> الأقسام</a></li>
+                <li><a href="admin-panel.html" target="_blank"><i class="fas fa-cogs"></i> لوحة التحكم</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+                <a href="checkout.html" class="btn-checkout">إتمام الشراء</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- الهيدر الرئيسي -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>اشتري وبيع كل شيء مستعمل في أسيوط</h1>
+                <p class="subtitle">أجهزة إلكترونية، ملابس، أثاث، كتب وأكثر. كل شيء بحالة جيدة وبأسعار مناسبة</p>
+                
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-truck"></i>
+                        <span>توصيل سريع في أسيوط</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-hand-holding-usd"></i>
+                        <span>الدفع عند الاستلام</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>ضمان الجودة</span>
+                    </div>
+                </div>
+                
+                <a href="#products" class="btn-primary">تصفح المنتجات الآن</a>
+            </div>
+            
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="متجر الأسوّق">
+            </div>
+        </div>
+    </header>
+
+    <!-- قسم المنتجات -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2 class="section-title">منتجات متاحة للشراء</h2>
+            
+            <div class="products-filters">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="electronics">إلكترونيات</button>
+                <button class="filter-btn" data-filter="clothing">ملابس</button>
+                <button class="filter-btn" data-filter="furniture">أثاث</button>
+            </div>
+            
+            <div class="products-grid" id="productsContainer">
+                <!-- المنتجات تحمّل عن طريق JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم كيف تشتري -->
+    <section class="how-to-buy">
+        <div class="container">
+            <h2 class="section-title">كيف تشتري من الأسوّق؟</h2>
+            
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <i class="fas fa-search"></i>
+                    <h3>ابحث عن المنتج</h3>
+                    <p>تصفح الأقسام واختر المنتج الذي يناسبك</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <i class="fas fa-cart-plus"></i>
+                    <h3>أضف إلى السلة</h3>
+                    <p>اضغط على زر أضف إلى السلة</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <i class="fas fa-check-circle"></i>
+                    <h3>أكمل الطلب</h3>
+                    <p>اذهب إلى صفحة إتمام الشراء وأدخل بياناتك</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <i class="fas fa-truck"></i>
+                    <h3>استلم المنتج</h3>
+                    <p>استلم منتجك في أسيوط وادفع نقداً</p>
+                </div>
+            </div>
+            
+            <div class="cta">
+                <a href="checkout.html" class="btn-primary btn-large">ابدأ الشراء الآن</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>الأسوّق</h3>
+                    <p>متجر الأشياء المستعملة في أسيوط</p>
+                    <p><i class="fas fa-map-marker-alt"></i> أسيوط - حي غرب</p>
+                    <p><i class="fas fa-phone"></i> 01012345678</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <a href="index.html">الرئيسية</a>
+                    <a href="#products">المنتجات</a>
+                    <a href="admin-panel.html" target="_blank">لوحة التحكم</a>
+                    <a href="checkout.html">إتمام الشراء</a>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2024 الأسوّق - جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- نافذة السلة -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> سلة المشتريات</h3>
+            <button class="close-cart">&times;</button>
+        </div>
+        
+        <div class="cart-items" id="cartItems">
+            <!-- تظهر عناصر السلة هنا -->
+        </div>
+        
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>المجموع:</span>
+                <span class="total-price">0 ج.م</span>
+            </div>
+            <a href="checkout.html" class="btn-primary btn-block">إتمام الشراء</a>
+        </div>
+    </div>
+
+    <!-- نافذة تأكيد الإضافة للسلة -->
+    <div class="notification" id="addToCartNotification">
+        <i class="fas fa-check-circle"></i>
+        <span>تمت إضافة المنتج إلى السلة</span>
+    </div>
+
+    <!-- تحميل الملفات JavaScript -->
+    <script src="products-db.js"></script>
+    <script src="cart-manager.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
